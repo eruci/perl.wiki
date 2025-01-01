@@ -2,10 +2,10 @@
     "title"       : "yet another Perl powered company: Geolytica",
     "authors"     : ["ervin-ruci"],
     "date"        : "2024-12-31T12:00:00",
-    "tags"        : ["geolytica", "geoparsing", "ai", "geocoding", "poi"],
+    "tags"        : ["geolytica", "geoparsing", "ai", "geocoding", "poi", "geodata"],
     "draft"       : true,
-    "image"       : "/images/yappc-geolytica/perlai.png",
-    "thumbnail"   : "/images/yappc-geolytica/thumb-geo.png",
+    "image"       : "https://geolytica.com/Geolyticacomlogo.png",
+    "thumbnail"   : "https://geolytica.com/Geolyticacomlogo.png",
     "description" : "Some thoughts on our use of Perl over the years",
     "categories"  : "perl"
   }
