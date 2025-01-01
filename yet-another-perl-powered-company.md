@@ -1,11 +1,11 @@
   {
-    "title"       : "Perl in the era of AI hype: Geolytica",
+    "title"       : "yet another Perl powered company: Geolytica",
     "authors"     : ["ervin-ruci"],
     "date"        : "2024-12-31T12:00:00",
     "tags"        : ["geolytica", "geoparsing", "ai", "geocoding", "poi"],
     "draft"       : true,
-    "image"       : "/images/perl-in-the-era-of-ai-hype/perlai.png",
-    "thumbnail"   : "/images/perl-in-the-era-of-ai-hype/thumb-geo.png",
+    "image"       : "/images/yappc-geolytica/perlai.png",
+    "thumbnail"   : "/images/yappc-geolytica/thumb-geo.png",
     "description" : "Some thoughts on our use of Perl over the years",
     "categories"  : "perl"
   }
@@ -13,7 +13,7 @@
 
 ## Who am I?
 
-[Ervin Ruci](https://eruci.com). I've been using perl since building student information systems at Mount Allison University back in 1998, then building registry systems for cira.ca between 2000 and 2005 - the year I quit my day job and started my career as a location independent entrepreneur.
+[Ervin Ruci](https://eruci.com). I've been using Perl since 1998, building student information systems at Mount Allison University, then building registry systems for cira.ca between 2000 and 2005 - the year I quit my day job and became a location independent entrepreneur.
 
 My current active companies listed at [Geolytica.com](https://geolytica.com) all use Perl in the majority of the codebase - some exclusively so. The problem I'm focusing on is location intelligence, based on various types of ground truth data - such as street addresses and poi data associated with geographic coordinates (latitude, longitude).
 
